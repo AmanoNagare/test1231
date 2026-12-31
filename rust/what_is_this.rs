@@ -8,3 +8,5 @@ fn main(){
     println!();
     println!("GitHubどころかGitコマンドを一切触らずに、keymapだけで自動でURLを生成してくれるので、集中できますね＋＋＋");
 }
+
+
